@@ -1,3 +1,7 @@
 *{
     -ms-transform-origin: 4px;
 }
+body
+{
+    background-color: red;
+}
